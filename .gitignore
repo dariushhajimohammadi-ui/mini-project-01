@@ -1,0 +1,9 @@
+# Data
+data/creditcard.csv
+data/*.csv
+
+# Environments
+venv/
+env/
+.venv/
+.project_venv/
