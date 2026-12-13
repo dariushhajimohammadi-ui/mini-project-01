@@ -112,7 +112,7 @@ In my opinion, the KNN model with n=5 and a threshold of 0.3 is the best; howeve
 
 # 9.Running Instructions
 ```
-To use the modules, create a base and plug them in: first `data_prep`, then `train`, and finally `predict`.
+To use the modules, create a base and place them onto it: first `data_prep`, then `train`, and finally `predict`. Follow the instructions provided in the `test` file.
 ```
 
 
