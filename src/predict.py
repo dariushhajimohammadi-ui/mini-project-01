@@ -47,17 +47,17 @@ def cm_state(model_name,c_m):
 def pcv_results(model,X,y):
     # x,yاین همونایی است که ویژگی و هدف رو جدا کردیم 
 
-    if model == 'LogisticRegression':
+    if model == LogisticRegression:
         pipeline1 = Pipeline([
             ('scaler', StandardScaler()),
             ('model_c', model(max_iter=1000, random_state=42))
         ])
-    elif model == 'KNeighborsClassifier':
+    elif model == KNeighborsClassifier:
         pipeline1 = Pipeline([
             ('scaler', StandardScaler()),
             ('model_c', model(n_neighbors=5, algorithm='auto'))
         ])
-    elif model == 'DecisionTreeClassifier':
+    elif model == DecisionTreeClassifier:
         pipeline1 = Pipeline([
             ('scaler', StandardScaler()),
             ('model_c', model(max_depth=5, random_state=42))
@@ -95,4 +95,6 @@ def threshhold(model_name,model,X_test_scaled,y_test):
         y_pred = (y_proba >= thresh).astype(int)
         print('Threshold Precision Recall F1')
         print(f'   {thresh:.3f}   {precision_score(y_test, y_pred):.3f}   {recall_score(y_test, y_pred):.3f}   {f1_score(y_test, y_pred):.3f}')
+        c_m(model_name,y_pred,y_test)
+    
 

@@ -55,6 +55,7 @@ def handle_Duplicate(df):
 
     df = df.drop_duplicates().reset_index(drop=True)
     print(f"New shape: {df.shape}")
+    return df
 
 def s_f_l(df):
     X = df.drop('Class', axis=1)
