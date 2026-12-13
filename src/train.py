@@ -11,6 +11,7 @@ def train(model,X_train,y_train):
 def save_model(name_model,model,scaler):
     joblib.dump(model, f'models/{name_model}.pkl')
     joblib.dump(scaler, 'models/scaler.pkl')
+    print('saved')
 
 
 def load_artifacts(name_model):
